@@ -26,7 +26,7 @@ require (
 	github.com/dictyBase/fp-go-loom v0.10.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
 	github.com/jellydator/ttlcache/v3 v3.4.1
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/testcontainers/testcontainers-go/modules/nats v0.45.0
 	golang.org/x/text v0.44.0
 )
